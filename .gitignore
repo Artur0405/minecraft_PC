@@ -1,0 +1,49 @@
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Gradle
+.gradle/
+build/
+.gradle-cache/
+
+# Minecraft runtime
+run/
+runs/
+logs/
+crash-reports/
+saves/
+
+# Java
+*.class
+*.log
+*.hprof
+
+# IDE
+.idea/
+.vscode/
+*.iml
+.classpath
+.project
+.settings/
+out/
+
+# Python (future compiler)
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+local.properties
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
